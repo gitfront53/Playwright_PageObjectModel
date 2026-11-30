@@ -1,4 +1,4 @@
-exports.LoginPage = class LoginPage {
+export class LoginPage {
   constructor(page) {
     this.page = page;
     this.userName_textbox = page.getByRole("textbox", { name: "Username" });
